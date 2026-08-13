@@ -1,0 +1,36 @@
+{
+  "name": "cursor-edge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A field manual dashboard for catching up on Cursor after the Tab-and-chat years.",
+  "homepage": "https://github.com/Zach-Lee7/cursor-edge",
+  "bugs": {
+    "url": "https://github.com/Zach-Lee7/cursor-edge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zach-Lee7/cursor-edge.git"
+  },
+  "author": "Zach-Lee7",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "oxlint": "^1.75.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.0"
+  }
+}
